@@ -1,0 +1,115 @@
+aircraftId,name
+AC0,Aerospatiale/Alenia ATR 42-300
+AC1,Aerospatiale/Alenia ATR 42-500
+AC2,Aerospatiale/Alenia ATR 42-600
+AC3,Aerospatiale/Alenia ATR 72
+AC4,Airbus A300-600
+AC5,Airbus A310
+AC6,Airbus A318
+AC7,Airbus A319
+AC8,Airbus A320
+AC9,Airbus A321
+AC10,Airbus A330
+AC11,Airbus A330-200
+AC12,Airbus A330-300
+AC13,Airbus A340
+AC14,Airbus A340-200
+AC15,Airbus A340-300
+AC16,Airbus A340-500
+AC17,Airbus A340-600
+AC18,Airbus A380
+AC19,Airbus A380-800
+AC20,Antonov AN-140
+AC21,Antonov AN-24
+AC22,Antonov An-148
+AC23,Antonov An-158
+AC24,Avro RJ100
+AC25,Avro RJ85
+AC26,BAe 146
+AC27,BAe 146-100
+AC28,BAe 146-200
+AC29,BAe 146-300
+AC30,Beechcraft 1900
+AC31,Bell 212
+AC32,Boeing 717
+AC33,Boeing 737
+AC34,Boeing 737-200
+AC35,Boeing 737-300
+AC36,Boeing 737-400
+AC37,Boeing 737-500
+AC38,Boeing 737-600
+AC39,Boeing 737-700
+AC40,Boeing 737-800
+AC41,Boeing 737-900
+AC42,Boeing 747
+AC43,Boeing 747-400
+AC44,Boeing 747SP
+AC45,Boeing 757
+AC46,Boeing 757-200
+AC47,Boeing 757-300
+AC48,Boeing 767
+AC49,Boeing 767-200
+AC50,Boeing 767-300
+AC51,Boeing 767-400
+AC52,Boeing 777
+AC53,Boeing 777-200
+AC54,Boeing 777-200LR
+AC55,Boeing 777-300
+AC56,Boeing 777-300ER
+AC57,Boeing 787
+AC58,Boeing 787-8
+AC59,British Aerospace ATP
+AC60,British Aerospace Jetstream 31
+AC61,British Aerospace Jetstream 32
+AC62,British Aerospace Jetstream 41
+AC63,Canadair Regional Jet 1000
+AC64,Canadair Regional Jet 200
+AC65,Canadair Regional Jet 700
+AC66,Canadair Regional Jet 900
+AC67,Cessna 172
+AC68,Cessna Citation CJ3
+AC69,De Havilland Canada DHC-2 Beaver
+AC70,De Havilland Canada DHC-6 Twin Otter
+AC71,De Havilland Canada DHC-7 Dash 7
+AC72,De Havilland Canada DHC-8-100 Dash 8 / 8Q
+AC73,De Havilland Canada DHC-8-200 Dash 8 / 8Q
+AC74,De Havilland Canada DHC-8-300 Dash 8
+AC75,De Havilland Canada DHC-8-400 Dash 8Q
+AC76,Douglas DC-9-30
+AC77,Embraer 170
+AC78,Embraer 175
+AC79,Embraer 190
+AC80,Embraer 195
+AC81,Embraer EMB 110 Bandeirante
+AC82,Embraer EMB 120 Brasilia
+AC83,Embraer RJ140
+AC84,Embraer RJ145
+AC85,Fairchild Dornier 328JET
+AC86,Fairchild Dornier Do.228
+AC87,Fairchild Dornier Do.328
+AC88,Fokker 100
+AC89,Fokker 50
+AC90,Fokker 70
+AC91,Harbin Yunshuji Y12
+AC92,Ilyushin IL114
+AC93,McDonnell Douglas MD-11
+AC94,McDonnell Douglas MD-82
+AC95,McDonnell Douglas MD-83
+AC96,McDonnell Douglas MD-87
+AC97,McDonnell Douglas MD-88
+AC98,McDonnell Douglas MD-90
+AC99,Pilatus Britten-Norman BN-2A Mk III Trislander
+AC100,Pilatus Britten-Norman BN-2A/B Islander
+AC101,Pilatus PC-12
+AC102,Piper PA-31 Navajo
+AC103,Piper PA-46
+AC104,Saab 2000
+AC105,Saab SF340A/B
+AC106,Shorts SD.360
+AC107,Sikorsky S-76
+AC108,Sukhoi Superjet 100-95
+AC109,Tupolev Tu-134
+AC110,Tupolev Tu-154
+AC111,Tupolev Tu-204
+AC112,Yakovlev Yak-40
+AC113,Yakovlev Yak-42

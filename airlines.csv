@@ -1,0 +1,489 @@
+airlineId,name,country
+A0,Tuna Aero,Sweden
+A1,Cranwell Flying Training Unit,United Kingdom
+A2,Renan,Moldova
+A3,Voar Lda,Angola
+A4,Southern Cargo Air Lines,Russia
+A5,Regional Air,Mauritania
+A6,Nurnberger Flugdienst,Germany
+A7,Z-Avia,Armenia
+A8,Southeast Airmotive,United States
+A9,Trinity Air Bahamas,Bahamas
+A10,Taxi de Veracruz,Mexico
+A11,Universal Airlines,Guyana
+A12,Quest Diagnostics,United States
+A13,Walsten Air Services,Canada
+A14,Northwood Headquarters,United Kingdom
+A15,Quebec Government Air Service,Canada
+A16,Servicio Tecnico Aero De Mexico,Mexico
+A17,Sky Harbor Air Service,United States
+A18,Tajikstan,Tajikistan
+A19,Spirit of Africa Airlines,Sudan
+A20,South Central Air,United States
+A21,Royal Air Force,United Kingdom
+A22,Professional Express Courier Service,United States
+A23,Qatar Amiri Flight,Qatar
+A24,Royal American Airways,United States
+A25,SAM Colombia,Colombia
+A26,Shooter Air Courier,Canada
+A27,Styrian Airways,Austria
+A28,Transportes Aereos Regionales,Mexico
+A29,US Marshals Service,United States
+A30,Vuelos Internos Privados VIP,Ecuador
+A31,XP Internation,Netherlands
+A32,Jupiter Airlines,United Arab Emirates
+A33,Alghanim,United States
+A34,Stephenville Aviation Services,Canada
+A35,Skydrift,United Kingdom
+A36,Sunbird Airlines,United States
+A37,Sheremetyevo-Cargo,Russia
+A38,Servicios Aereos Sunset,Mexico
+A39,Spectrem Air,South Africa
+A40,Tranporte Amazonair,Venezuela
+A41,West African Airlines,Benin
+A42,Western Arctic Air,Canada
+A43,Western Aviators,United States
+A44,Simrik Airlines,Nepal
+A45,Westland Helicopters,United Kingdom
+A46,Church Fenton Flying Training Unit,United Kingdom
+A47,Richland Aviation,United States
+A48,Royal Daisy Airlines,Uganda
+A49,Roraima Airways,Guyana
+A50,Transportes Aereos del Mundo Maya,Mexico
+A51,Star Aviation,United Kingdom
+A52,Sham Wing Airlines,Syrian Arab Republic
+A53,Wind Rose Aviation,Ukraine
+A54,Thai Flying Helicopter Service,Thailand
+A55,Sky Bahamas,Bahamas
+A56,Safe Air,Pakistan
+A57,Sundorph Aeronautical Corporation,United States
+A58,Trabajos Aereos Vascongados,Spain
+A59,Top Sky International,Indonesia
+A60,Hellenic Star Airways,Greece
+A61,Air Bucharest,Romania
+A62,Seco International,Japan
+A63,Privilege Style L,Spain
+A64,Viscount Air Service,United States
+A65,Zantop International Airlines,United States
+A66,Ues-Avia Aircompany,Ukraine
+A67,Cathay Pacific,Hong Kong
+A68,Rick Lucas Helicopters,New Zealand
+A69,Sioux Falls Aviation,United States
+A70,Sky Bus,United States
+A71,Zhejiang Airlines,China
+A72,Southern Air Charter,Bahamas
+A73,S C Ion Tiriac,Romania
+A74,Rossair,South Africa
+A75,SADELCA - Sociedad Aerea Del Caqueta,Colombia
+A76,Swiss Air Force,Switzerland
+A77,The Lancair Company,United States
+A78,The Army Aviation Heritage Foundation,United States
+A79,TAG Aviation USA,United States
+A80,Sark International Airways,United Kingdom
+A81,Southern Airways,United States
+A82,Southern Ohio Aviation Sales,United States
+A83,Transportacion Aerea Del Mar De Cortes,Mexico
+A84,Servicios Aereos Premier,Mexico
+A85,VIP-Avia,Georgia
+A86,Tomsk-Avia,Russia
+A87,Taftan Airlines,Iran
+A88,Vistajet,Canada
+A89,Victor Tagle Larrain,Chile
+A90,East Horizon,Afghanistan
+A91,Servicios Aereos de Chihuahua Aerochisa,Mexico
+A92,Servicios Aereos Avandaro,Mexico
+A93,Inter European Airways,United Kingdom
+A94,Servizi Aerei,Italy
+A95,Raytheon Aircraft Company,United States
+A96,Trans Air Charter,United States
+A97,Walmart Aviation,United States
+A98,Austrian Airlines,Austria
+A99,Tamir Airways,Israel
+A100,South African Non Scheduled Airways,South Africa
+A101,United Arabian Airlines,Sudan
+A102,Transporte Aereo Ernesto Saenz,Mexico
+A103,Direct Aero Services,Romania
+A104,River Ministries Air Charter,South Africa
+A105,Rutland Aviation,United Kingdom
+A106,Solent Flight,United Kingdom
+A107,Trans Euro Air,United Kingdom
+A108,Ukraine Transavia,Ukraine
+A109,Wiggins Airways,United States
+A110,Servicios Aereos Profesionales,Dominican Republic
+A111,Sahel Aviation Service,Mali
+A112,Servicio Aereo Saltillo,Mexico
+A113,Whyalla Airlines,Australia
+A114,Trans Atlantic Airlines,Sierra Leone
+A115,SASCO Airlines,Sudan
+A116,Rusline,Russia
+A117,Sunshine Air Tours,United States
+A118,Fly Africa Zimbabwe,Zimbabwe
+A119,Williams Air,United States
+A120,Viking Airlines,Sweden
+A121,Socofer,Angola
+A122,Servicios Aereos San Cristobal,Mexico
+A123,TG Aviation,United Kingdom
+A124,Volga Aviaexpress,Russia
+A125,Zephyr Express,United States
+A126,EgyptAir Express,Egypt
+A127,Eastern Atlantic Charters,United States
+A128,Tramson Limited,Sudan
+A129,Twin Town Leasing Company,United States
+A130,Trans Continental Airlines,United States
+A131,Rivne Universal Avia,Ukraine
+A132,Rutas Aereas,Venezuela
+A133,Transcontinental Airlines,Kazakhstan
+A134,White Eagle Aviation,Poland
+A135,Norwegian Air International,Norway
+A136,Secretaria de Marina,Mexico
+A137,Vega Air Company,Ukraine
+A138,Eagle Canyon Airlines,United States
+A139,Survey Udara (Penas),Indonesia
+A140,Skif-Air,Ukraine
+A141,Swazi Express Airways,Swaziland
+A142,FLYJET,Poland
+A143,Servicios Aereos Nacionales,Ecuador
+A144,Sky Exec Aviation Services,Nigeria
+A145,Samarkand Airways,Uzbekistan
+A146,Safari Express Cargo,Kenya
+A147,Salair,United States
+A148,Servicos De Alquiler,Mexico
+A149,Taxirey,Mexico
+A150,Taxis Aereos De Parral,Mexico
+A151,Saint Barth Commuter,France
+A152,Tecnicas Fotograficas,Spain
+A153,Sunwest Home Aviation,Canada
+A154,Westair Aviation,Namibia
+A155,Skymaster Air Taxi,United States
+A156,Slate Falls Airways,Canada
+A157,Servicios Aereos Slainte,Mexico
+A158,Taban Air Lines,Iran
+A159,Samal Air,Kazakhstan
+A160,Spanish Air Force,Spain
+A161,Tradewind Aviation,United States
+A162,United Kingdom Civil Aviation Authority,United Kingdom
+A163,Universal Jet,Spain
+A164,WRA Inc,United States
+A165,Zhez Air,Kazakhstan
+A166,Temsco Helicopters,United States
+A167,Medallion Air,Romania
+A168,Transaviabaltika,Lithuania
+A169,Egyptair,Egypt
+A170,Walter I Linkoping,Sweden
+A171,Salpa Aviation,Sudan
+A172,Coningsby Flying Training Unit,United Kingdom
+A173,State Air Company Berkut,Kazakhstan
+A174,Trans Jet Airways,Sweden
+A175,Trans Am Compania,Ecuador
+A176,VIM-Aviaservice,Russia
+A177,Sky Airlines,Turkey
+A178,Sonair Servico Aereo,Angola
+A179,Compania de Aviacion Faucett,Peru
+A180,Sevenair,Tunisia
+A181,Transportacion Aerea del Norte,Mexico
+A182,Tar Heel Aviation,United States
+A183,Quick Air Jet Charter,Germany
+A184,RAF Leuchars,United Kingdom
+A185,Race Cargo Airlines,Ghana
+A186,Richards Aviation,United States
+A187,Royal Aviation Express,Canada
+A188,Shalom Air Services,Nigeria
+A189,Sabang Merauke Raya Air Charter,Indonesia
+A190,Savanah Airlines,Nigeria
+A191,Vertair,United Kingdom
+A192,Winlink,Saint Lucia
+A193,Kan Air,Thailand
+A194,Puma Linhas Aereas,Brazil
+A195,Sirvair,Mexico
+A196,FTI Fluggesellschaft,Germany
+A197,Servicios Intergrales De Aviacion,Mexico
+A198,Swift Air (Interstate Equipment Leasing),United States
+A199,United Kingdom Royal VIP Flights,United Kingdom
+A200,TAB Express International,United States
+A201,Voronezh Aircraft Manufacturing Society,Russia
+A202,University Air Squadron,United Kingdom
+A203,Safarilink Aviation,Kenya
+A204,OCEAN AIR CARGO,India
+A205,Korea Express Air,South Korea
+A206,Skyfreight,United States
+A207,Triple Alpha,Germany
+A208,Promotora Industria Totolapa,Mexico
+A209,South West Air,Canada
+A210,Shans Air,Russia
+A211,Teledyne Continental Motors,United States
+A212,Transnorthern,United States
+A213,Texas Airlines,United States
+A214,Tbilisi Aviation University,Georgia
+A215,US Army Parachute Team,United States
+A216,Vertical-T Air Company,Russia
+A217,SUR Lineas Aereas,Argentina
+A218,Tunisavia,Tunisia
+A219,Qatar Air Cargo,Qatar
+A220,Unijet,France
+A221,Tajikair,Tajikistan
+A222,Sedona Air Center,United States
+A223,Universal Jet Aviation,United States
+A224,Warbelow's Air Ventures,United States
+A225,Rikspolisstyrelsen,Sweden
+A226,SANSA,Costa Rica
+A227,Waddington FTU,United Kingdom
+A228,Royal Phnom Penh Airways,Cambodia
+A229,Norlandair,Iceland
+A230,Star Air,Indonesia
+A231,Travelair,Germany
+A232,Salem,Kazakhstan
+A233,Taxis Turisticos Marakame,Mexico
+A234,White,Portugal
+A235,Yak-Service,Russia
+A236,Surninam International Victory Airline,Suriname
+A237,Volare Airlines,Ukraine
+A238,STA-MALI,Mali
+A239,S.P. Aviation,United States
+A240,Servicios Aereos Universitarios,Mexico
+A241,Golden Myanmar Airlines,Burma
+A242,Princely Jets,Pakistan
+A243,Searca,Colombia
+A244,Servicios Aereos La Marquesa,Mexico
+A245,Skyline,Nigeria
+A246,Transcontinental Sur,Uruguay
+A247,United Kingdom Royal VIP Flight,United Kingdom
+A248,Professione VOlare,Italy
+A249,Raven Air,United States
+A250,Rubystar,Belarus
+A251,Top-Fly,Spain
+A252,Swedish Airlines,Sweden
+A253,Real Aeroclub De Ternerife,Spain
+A254,Shawnee Airline,United States
+A255,West Coast Airlines,Ghana
+A256,Xclusive Jet Charter Limited,United Kingdom
+A257,Transaven,Venezuela
+A258,Swiss Air-Ambulance,Switzerland
+A259,Sky Gate International Aviation,Kyrgyzstan
+A260,Rangemile Limited,United Kingdom
+A261,Tenir Airlines,Kyrgyzstan
+A262,Regional Air Express,Germany
+A263,Severstal,Russia
+A264,TRAM,Mauritania
+A265,Transarabian Transportation Services,Uganda
+A266,WSI Corporation,United States
+A267,Tag Aviation UK,United Kingdom
+A268,Sun Freight Logistics,Thailand
+A269,Unsped Paket Servisi,Turkey
+A270,Air Italy Egypt,Egypt
+A271,Rwanda Airlines,Rwanda
+A272,Vega Aviation,Sudan
+A273,Zenith Air,South Africa
+A274,Seacoast Airlines,United States
+A275,South Pacific Island Airways,United States
+A276,Tadair,Spain
+A277,Air 26,Angola
+A278,Trans Asian Airlines,Kazakhstan
+A279,US Check Airlines,United States
+A280,Raya Jet,Jordan
+A281,Southern Cross Aviation,United States
+A282,Ptarmigan Airways,Canada
+A283,Leeming Flying Training Unit,United Kingdom
+A284,Ram Aircraft Corporation,United States
+A285,Reef Air,New Zealand
+A286,Shaheen Air Cargo,Pakistan
+A287,Starspeed,United Kingdom
+A288,Silesia Air,Czech Republic
+A289,Starair,Ireland
+A290,Svenska Direktflyg,Sweden
+A291,Servico Aereo Regional,Mozambique
+A292,Spectrum Air Service,United States
+A293,Transportes Aereos De Xalapa,Mexico
+A294,Transportes Aereos Don Carlos,Chile
+A295,Wings Air Transport,Sudan
+A296,Wings of Lebanon Aviation,Lebanon
+A297,Zanair,Tanzania
+A298,CBM America,United States
+A299,Holidays Czech Airlines,Czech Republic
+A300,Malaysia Wings,Malaysia
+A301,Streamline,South Africa
+A302,Taunus Air Gmbh,Germany
+A303,Reed Aviation,United Kingdom
+A304,Sunwest Aviation (Lindquist Investment),United States
+A305,Priority Aviation Company,United States
+A306,Top Speed,Austria
+A307,TAPC Aviatrans Aircompany,Uzbekistan
+A308,Transport Canada,Canada
+A309,Zapolyarie Airlines,Russia
+A310,Servicios Ejecutivos Gosa,Mexico
+A311,Wiking Helikopter Service,Germany
+A312,Telford Aviation,United States
+A313,Sella Aviation,Netherlands
+A314,Tranporte Aereo Dominicano,Dominican Republic
+A315,Rotana Jet,United Arab Emirates
+A316,Lossiemouth Flying Training Unit,United Kingdom
+A317,Timberline Air,Canada
+A318,Slovak Government Flying Service,Slovakia
+A319,Air Cudlua,United Kingdom
+A320,Trans Air-Benin,Benin
+A321,Saha Airlines Services,Iran
+A322,Weasua Air Transport Company,Liberia
+A323,Toumai Air Tchad,Chad
+A324,Travel International Air Charters,Zambia
+A325,VZ Flights,Mexico
+A326,Zaire Aero Service,Democratic Republic of Congo
+A327,Transafrik International,Sao Tome and Principe
+A328,Quisqueya Airlines,Haiti
+A329,Transpac Express,Australia
+A330,AtlasGlobal Ukraine,Ukraine
+A331,Pro Air,United States
+A332,RAF St Athan,United Kingdom
+A333,Wapiti Aviation,Canada
+A334,Tiphook PLC,United Kingdom
+A335,Servicios Aereos Luce,Mexico
+A336,Wind Spirit Air,United States
+A337,Private Jet Management,United States
+A338,Mann Yadanarpon Airlines,Burma
+A339,Servicio De Viglancia Aerea Del Ministerio De Seguridad Publica,Costa Rica
+A340,Transbrasil,Brazil
+A341,South Coast Aviation,United Kingdom
+A342,Air Engiadina-BRN,Switzerland
+A343,Rotormotion,United Kingdom
+A344,Trans American Airlines (Trans Am),Peru
+A345,Vointeh,Bulgaria
+A346,Thai Pacific Airlines Business,Thailand
+A347,Soonair Lines,United States
+A348,Tradewinds Airlines,United States
+A349,Yuzhnaya Aircompany,Kazakhstan
+A350,Transwede Airways,Sweden
+A351,Tyrol Air Ambulance,Austria
+A352,Twinjet Aircraft Sales,United Kingdom
+A353,Royal Bahrain Airlines,Bahrain
+A354,Vichi,Moldova
+A355,United Arab Emirates Air Force,United Arab Emirates
+A356,TAF Helicopters,Spain
+A357,Servicios Aereos de Los Angeles,Mexico
+A358,Vickers Limited,United Kingdom
+A359,Tashkent Aircraft Production Corporation,Uzbekistan
+A360,West Air Luxembourg,Luxembourg
+A361,Skyplan Services,Canada
+A362,Tas Aviation,United States
+A363,Rover Airways International,United States
+A364,Southern Right Air Charter,South Africa
+A365,Riau Airlines,Indonesia
+A366,Uganda Airlines,Uganda
+A367,University of North Dakota,United States
+A368,STAC Swiss Government Flights,Switzerland
+A369,Skyjet,Kazakhstan
+A370,Smalandsflyg,Sweden
+A371,Worldwide Jet Charter,United States
+A372,Sakaviaservice,Georgia
+A373,Samar Air,Tajikistan
+A374,Sector Airlines,Canada
+A375,Transport Facilitators,United States
+A376,Travel Express Aviation Services,Indonesia
+A377,Woodgate Executive Air Charter,United Kingdom
+A378,Flugfelag Vestmannaeyja,Iceland
+A379,Grand China Air,China
+A380,Flybe Finland Oy,Finland
+A381,Go2Sky,Slovakia
+A382,Boliviana de Aviacion,Bolivia
+A383,Sun Pacific International,United States
+A384,Wisman Aviation,United States
+A385,Rog-Air,Canada
+A386,Tramon Air,South Africa
+A387,Trading Air Cargo,Mauritania
+A388,Yuzhmashavia,Ukraine
+A389,Tikal Jets Airlines,Guatemala
+A390,Vacationair,Canada
+A391,Ridder Avia,Kazakhstan
+A392,Trans-Air-Link,United States
+A393,Solinair,Slovenia
+A394,Sentel Corporation,United States
+A395,Saber Airlines,Egypt
+A396,Suburban Air Freight,United States
+A397,Sky Wings Airlines,Greece
+A398,Second Sverdlovsk Air Enterprise,Russia
+A399,TLC Air,United States
+A400,Transportacion Aerea De Queretaro,Mexico
+A401,Universal Airways,United States
+A402,Executive AirShare,United States
+A403,Pouya Air,Iran
+A404,Pyramid Air Lines,Egypt
+A405,Marham Flying Training Unit,United Kingdom
+A406,Ray Aviation,Israel
+A407,Red Arrows Display Squadron,United Kingdom
+A408,Sud Airlines,France
+A409,Stichting Vliegschool 16Hoven,Netherlands
+A410,Transport Africa,Sierra Leone
+A411,Trans-Pacific Orient Airways,Philippines
+A412,Veritair Ltd,United Kingdom
+A413,Welch Aviation,United States
+A414,Wings Aviation,Guyana
+A415,Comfort Express Virtual Charters Albany,United States
+A416,Ukraine Air Alliance,Ukraine
+A417,Uraiavia,Russia
+A418,Servicios De Transporte Aereo,Mexico
+A419,Skypower Express Airways,Nigeria
+A420,Texas Air Charters,United States
+A421,Air Asia X,Indonesia
+A422,Servicios De Rampa Y Mostrador,Mexico
+A423,Sun West Airlines,United States
+A424,Tango Bravo,France
+A425,United States Coast Guard Auxiliary,United States
+A426,Xerox Corporation,United States
+A427,Zorex,Spain
+A428,LIO Flugmennt,Iceland
+A429,Selkirk Remote Sensing,Canada
+A430,Dan-Air London,United Kingdom
+A431,Stadium City Limited,United Kingdom
+A432,Sevastopol-Avia,Ukraine
+A433,Star XL German Airlines,Germany
+A434,Star Up,Peru
+A435,Servicios Aeronauticos Aero Personal,Mexico
+A436,Western Air,Bahamas
+A437,Yellow Wings Air Services,Kenya
+A438,Jet Suite,United States
+A439,Qanot Sharq,Uzbekistan
+A440,Quantex Environmental,Canada
+A441,RAF Valley SAR Training Unit,United Kingdom
+A442,Red Sea Aviation,Egypt
+A443,Renown Aviation,United States
+A444,Richardson's Airway,United States
+A445,Royal Oman Police,Oman
+A446,Seven Bar Flying Service,United States
+A447,Selcon Airlines,Nigeria
+A448,Slovak Air Force,Slovakia
+A449,Special Scope Limited,United Kingdom
+A450,Sundance Air,Venezuela
+A451,Swedeways,Sweden
+A452,Sky Jet,Switzerland
+A453,Shuangyang General Aviation,China
+A454,Servicios Aereos Ejecutivos De La Laguna,Mexico
+A455,Sky Limo Corporation,United States
+A456,Servicios Aereos Del Norte,Mexico
+A457,Super Luza,Angola
+A458,SENEAM,Mexico
+A459,Transaustralian Air Express,Australia
+A460,Tobago Express,Trinidad and Tobago
+A461,Trabajos Aereos Murcianos,Spain
+A462,Trabajos Aereos,Spain
+A463,Taquan Air Services,United States
+A464,Taxi Aereo Cozatl,Mexico
+A465,United States Department Of Agriculture,United States
+A466,UFS,United States
+A467,UTAGE,Equatorial Guinea
+A468,Vega,Kazakhstan
+A469,Winair,United States
+A470,Windrose Air,Germany
+A471,Zagros Airlines,Iran
+A472,Enerjet,Canada
+A473,Air Century,Dominican Republic
+A474,Finlandian,Finland
+A475,AlbaStar,Spain
+A476,YES Airways,Poland
+A477,Bingo Airways,Poland
+A478,Russkie Krylya,Russia
+A479,Pro Air Service,United States
+A480,Puntavia Air Services,Djibouti
+A481,Skyways,Argentina
+A482,Valan Limited,Moldova
+A483,Wings Airways,United States
+A484,Samson Aviation,United Kingdom
+A485,Rynes Aviation,United States
+A486,VIP Air,Slovakia
+A487,BA101,United Kingdom
